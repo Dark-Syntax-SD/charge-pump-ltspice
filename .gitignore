@@ -1,0 +1,11 @@
+# LTspice simulation outputs
+*.raw
+*.log
+*.fft
+*.op.raw
+*.net
+
+# Windows / editor noise
+Thumbs.db
+Desktop.ini
+.vs/
