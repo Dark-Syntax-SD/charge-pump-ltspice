@@ -44,8 +44,8 @@ LTspice transient comparison of 1N4148 diode and NMOS charge pumps from a 1.8 V 
 
 | Topology | Transient & Schematic Snapshot | Cursor Reading |
 | :--- | :---: | :--- |
-| **Diode Pump** | ![Diode LTspice schematic and transient](docs/diode_cursor_tran.png) | `V(o/p) = 2.6910038 V` at `97.235023 ms` |
-| **MOSFET Pump** | ![MOSFET LTspice schematic and transient](docs/mosfet_cursor_tran.png) | `V(n002) = 3.5406616 V` at `2.5 ms` |
+| **Diode Pump** | ![Diode LTspice schematic and transient](diode_cursor_tran.png) | `V(o/p) = 2.6910038 V` at `97.235023 ms` |
+| **MOSFET Pump** | ![MOSFET LTspice schematic and transient](mosfet_cursor_tran.png) | `V(n002) = 3.5406616 V` at `2.5 ms` |
 
 <details>
 <summary><strong>Engineering Notes & Caveats (click to expand)</strong></summary>
